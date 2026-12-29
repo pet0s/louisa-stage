@@ -1,0 +1,7 @@
+{
+  "projection-room": {"repo": "https://github.com/pet0s/projection-room", "fonts": true},
+  "table-and-rope":  {"repo": "https://github.com/pet0s/table-and-rope", "fonts": false},
+  "louisa-stage":    {"repo": "https://github.com/pet0s/louisa-stage", "fonts": true},
+  "ARCHIVE_LAB":     {"repo": "https://github.com/pet0s/ARCHIVE_LAB", "fonts": false, "only_if_named": true},
+  "tests":           {"repo": "https://github.com/pet0s/tests", "fonts": false}
+}

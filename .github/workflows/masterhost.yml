@@ -1,0 +1,21 @@
+# After each push to main: send the site to sites.pet0s.com.
+# Needs the secret MASTERHOST (Settings, Secrets and variables, Actions). Without it nothing is sent.
+name: Masterhost
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: masterhost
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: bash .github/masterhost/run.sh
+        env:
+          MASTERHOST: ${{ secrets.MASTERHOST }}
